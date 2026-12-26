@@ -1,0 +1,34 @@
+# Raw third-party benchmark datasets (see README for public sources)
+data/
+
+# Non-manuscript local media
+explainer_video_bn/
+
+# Private submission correspondence & duplicate bundle
+manuscript/cover_letter.tex
+manuscript/cover_letter.pdf
+manuscript/elsevier_submission_package.zip
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# LaTeX intermediates
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.swp

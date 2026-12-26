@@ -1,0 +1,5 @@
+- Two-regime SEI-knee ODE with IRLS-RBF stabilizes partial-charge SOH.
+- Auto-diff monotonicity cuts accessibility violations under sensor noise.
+- Zero-leakage locally-weighted conformal UQ adapts width at aging knees.
+- Audited across 27 LCO/NCM523 cells (7,231 cycles) and 3 seeds.
+- Hits 1.03% RMSE, 6.50% IS95, and 1.55% 3-cell RMSE.
